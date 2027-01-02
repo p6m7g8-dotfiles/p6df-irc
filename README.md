@@ -34,7 +34,7 @@ TODO: Add a short summary of this module.
 
 - `p6_irc` -> `p6df::modules::irc::cmd`
 - `p6_irc_attach` -> `p6df::modules::irc::attach`
-- `p6_irc_init` -> `p6df::modules::irc::init`
+- `p6_irc_init` -> `p6df::modules::irc::start`
 
 ### Functions
 
@@ -53,10 +53,6 @@ TODO: Add a short summary of this module.
 
 #### p6df-irc/lib
 
-##### p6df-irc/lib/cmd.sh
-
-- `p6df::modules::irc::cmd()`
-
 ##### p6df-irc/lib/irc.sh
 
 - `p6df::modules::irc::attach()`
@@ -69,37 +65,38 @@ TODO: Add a short summary of this module.
 .
 ├── init.zsh
 ├── lib
-│   ├── cmd.sh
 │   └── irc.sh
 ├── README.md
-└── share
-    └── irssi
-        ├── config
-        └── scripts
-            ├── autorealname.pl
-            ├── autorun
-            │   ├── autorealname.pl -> ../autorealname.pl
-            │   ├── awaybar.pl -> ../awaybar.pl
-            │   ├── awl.pl -> ../awl.pl
-            │   ├── cap_sasl.pl -> ../cap_sasl.pl
-            │   ├── go2.pl -> ../go2.pl
-            │   ├── history_search.pl -> ../history_search.pl
-            │   ├── idletime.pl -> ../idletime.pl
-            │   ├── nickcolor.pl -> ../nickcolor.pl
-            │   ├── nicklist-tmux.pl -> ../nicklist-tmux.pl
-            │   └── usercount.pl -> ../usercount.pl
-            ├── awaybar.pl
-            ├── awl.pl
-            ├── go2.pl
-            ├── history_search.pl
-            ├── idletime.pl
-            ├── nickcolor.pl
-            ├── nicklist-tmux.pl
-            ├── resize_split.pl
-            ├── trackbar.pl
-            └── usercount.pl
+├── share
+│   └── irssi
+│       ├── config
+│       └── scripts
+│           ├── autorealname.pl
+│           ├── autorun
+│           │   ├── autorealname.pl -> ../autorealname.pl
+│           │   ├── awaybar.pl -> ../awaybar.pl
+│           │   ├── awl.pl -> ../awl.pl
+│           │   ├── cap_sasl.pl -> ../cap_sasl.pl
+│           │   ├── go2.pl -> ../go2.pl
+│           │   ├── history_search.pl -> ../history_search.pl
+│           │   ├── idletime.pl -> ../idletime.pl
+│           │   ├── nickcolor.pl -> ../nickcolor.pl
+│           │   ├── nicklist-tmux.pl -> ../nicklist-tmux.pl
+│           │   └── usercount.pl -> ../usercount.pl
+│           ├── awaybar.pl
+│           ├── awl.pl
+│           ├── go2.pl
+│           ├── history_search.pl
+│           ├── idletime.pl
+│           ├── nickcolor.pl
+│           ├── nicklist-tmux.pl
+│           ├── resize_split.pl
+│           ├── trackbar.pl
+│           └── usercount.pl
+└── t
+    └── irc.sh
 
-6 directories, 26 files
+7 directories, 26 files
 ```
 
 ## Author

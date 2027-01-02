@@ -8,7 +8,7 @@
 ######################################################################
 p6df::modules::irc::deps() {
   ModuleDeps=(
-    p6m7g8-dotfiles/p6df-shell
+    p6m7g8-dotfiles/p6df-tmux
   )
 }
 
@@ -29,7 +29,7 @@ p6df::modules::irc::aliases::init() {
 
   p6_alias "p6_irc" "p6df::modules::irc::cmd"
   p6_alias "p6_irc_attach" "p6df::modules::irc::attach"
-  p6_alias "p6_irc_init" "p6df::modules::irc::init"
+  p6_alias "p6_irc_init" "p6df::modules::irc::start"
 
   p6_return_void
 }
